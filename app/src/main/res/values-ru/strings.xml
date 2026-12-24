@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Информант сети</string>
+    <string name="channel_name">Мониторинг сети</string>
+    <string name="channel_desc">Скорость передачи данных и сигнал вышки</string>
+
+    <string name="section_status">Текущее соединение</string>
+    <string name="speed_down">↓ %1$s</string>
+    <string name="speed_up">↑ %1$s</string>
+    <string name="no_data">—</string>
+    <string name="signal_dbm">%1$d dBm</string>
+    <string name="signal_unknown">Сигнал: нет данных. Выдайте разрешения и включите геолокацию.</string>
+
+    <string name="section_permissions">Разрешения</string>
+    <string name="perm_phone_location">Телефон и геолокация (сигнал, данные вышки)</string>
+    <string name="perm_notifications">Уведомления (строка состояния и служба)</string>
+    <string name="perm_overlay">Поверх других окон (наложение в строке состояния)</string>
+    <string name="perm_yes">есть</string>
+    <string name="perm_no">нет</string>
+    <string name="btn_grant_perms">Выдать разрешения</string>
+    <string name="btn_overlay_perm">Разрешить наложение</string>
+
+    <string name="section_statusbar">Строка состояния</string>
+    <string name="overlay_switch">Наложение рядом с часами</string>
+    <string name="side_right">Сторона: справа</string>
+    <string name="side_left">Сторона: слева</string>
+    <string name="offset_fmt">Сдвиг: %1$d dp</string>
+    <string name="overlay_hint">Наложение дополняет уведомление. На части прошивок строка состояния рисуется поверх наложения. Если его не видно, сдвиньте вниз кнопкой ↑.</string>
+    <string name="overlay_perm_needed">Сначала разрешите показ поверх других окон.</string>
+
+    <string name="section_widget">Виджет на главном экране</string>
+    <string name="widget_add">Добавить виджет на главный экран</string>
+    <string name="widget_pin_requested">Запрос на добавление виджета отправлен</string>
+    <string name="widget_pin_unsupported">Лаунчер не добавляет виджет автоматически. Добавьте его из списка виджетов.</string>
+
+    <string name="section_service">Служба мониторинга</string>
+    <string name="service_switch">Работать в фоне</string>
+    <string name="service_channel_running">Мониторинг активен</string>
+
+    <string name="widget_empty">—</string>
+    <string name="notif_initial">Запуск…</string>
+</resources>

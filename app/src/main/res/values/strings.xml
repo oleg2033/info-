@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Net Informant</string>
+    <string name="channel_name">Network monitor</string>
+    <string name="channel_desc">Live data speed and cell signal</string>
+
+    <string name="section_status">Current connection</string>
+    <string name="speed_down">↓ %1$s</string>
+    <string name="speed_up">↑ %1$s</string>
+    <string name="no_data">—</string>
+    <string name="signal_dbm">%1$d dBm</string>
+    <string name="signal_unknown">Signal: no data. Grant permissions and turn on location.</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="perm_phone_location">Phone state and location (signal, cell data)</string>
+    <string name="perm_notifications">Notifications (status bar and service)</string>
+    <string name="perm_overlay">Display over other apps (status bar overlay)</string>
+    <string name="perm_yes">granted</string>
+    <string name="perm_no">not granted</string>
+    <string name="btn_grant_perms">Grant permissions</string>
+    <string name="btn_overlay_perm">Allow overlay</string>
+
+    <string name="section_statusbar">Status bar</string>
+    <string name="overlay_switch">Overlay near the clock</string>
+    <string name="side_right">Side: right</string>
+    <string name="side_left">Side: left</string>
+    <string name="offset_fmt">Offset: %1$d dp</string>
+    <string name="overlay_hint">The overlay is an addition to the notification. Some phones draw the status bar above the overlay. If you do not see it, move it down with ↑.</string>
+    <string name="overlay_perm_needed">Allow display over other apps first.</string>
+
+    <string name="section_widget">Home screen widget</string>
+    <string name="widget_add">Add widget to home screen</string>
+    <string name="widget_pin_requested">Widget request sent</string>
+    <string name="widget_pin_unsupported">The launcher cannot add the widget automatically. Add it from the widget list.</string>
+
+    <string name="section_service">Monitoring service</string>
+    <string name="service_switch">Run in background</string>
+    <string name="service_channel_running">Monitoring is active</string>
+
+    <string name="widget_empty">—</string>
+    <string name="notif_initial">Starting…</string>
+</resources>
